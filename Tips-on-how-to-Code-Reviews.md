@@ -1,4 +1,4 @@
-# Tips on how to Code Review
+# Tips on how to Code Reviews
 Someone asked you to review their PR! But how should you go about it? What should you be looking for? 
 
 ## 0. Requirements of the Ticket

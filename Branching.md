@@ -1,3 +1,5 @@
+# How to Branch
+
 For this project, we will be strictly enforcing branching using our version control system, Git. 
 
 ### **What is branching?**

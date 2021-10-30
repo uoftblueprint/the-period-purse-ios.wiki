@@ -1,3 +1,5 @@
+# How to Bugfix
+
 For this project, we will not be enforcing any testing, for the sake of time. However, this is a liability and can cause a lot of bugs to occur.
 
 ### **How will we attempt to prevent bugs?**

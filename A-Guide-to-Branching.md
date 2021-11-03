@@ -21,28 +21,28 @@ Instead, everyone will be developing on **feature branches** that stem off of th
 It’s important to know which branch you’re branching off of. You can check which branch you’re on by doing:
 
 ```bash
-git branch
-* master
-develop
-feature/TPP-22333
-feature/TPP-33344
+$ git branch
+  * master
+  develop
+  feature/TPP-22333
+  feature/TPP-33344
 ```
 
 From the example above, you are currently on the master branch. All feature branches are to be branched off from develop, so let’s switch to the develop branch.
 
 ```bash
-git checkout develop
-git branch
-master
-* develop
-feature/TPP-22333
-feature/TPP-33344
+$ git checkout develop
+$ git branch
+  master
+  * develop
+  feature/TPP-22333
+  feature/TPP-33344
 ```
 
 Now, we want to make a new branch. 
 
 ```bash
-git branch <your branch name here>
+$ git branch <your branch name here>
 ```
 
 Now you’re all set to work!
@@ -52,7 +52,7 @@ Now you’re all set to work!
 Before you switch branches, you must commit or `git stash` all of your uncommitted work. After that, you can run:
 
 ```bash
-git checkout feature/TPP-33344
+$ git checkout feature/TPP-33344
 ```
 
 ### **What are feature branches?**
@@ -68,7 +68,7 @@ What happens if I’m not done with my work, but someone else pushes new changes
 In order to keep your branch up-to-date to have a seamless merge into the develop branch, you have to periodically pull from dev. Here’s the command to do it:
 
 ```bash
-git pull origin develop
+$ git pull origin develop
 ```
 
 You may encounter some code conflicts along the way. Here is what you should do in that situation:

@@ -1,6 +1,10 @@
 Welcome to the TPP wiki!
 
-Pages:
+Documentation: 
+
+* Model Architecture
+
+Help Pages:
 
 * [How to create a Pull Request (PR)](https://github.com/uoftblueprint/the-period-purse/wiki/How-to-create-a-Pull-Request-(PR))
 * [Pull Request Template](https://github.com/uoftblueprint/the-period-purse/wiki/Pull-Request-Template)

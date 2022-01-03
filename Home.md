@@ -1,8 +1,11 @@
 Welcome to the TPP wiki!
 
-Documentation: 
+API Documentation: 
 
-* [Model Architecture](https://github.com/uoftblueprint/the-period-purse/wiki/Model-Architecture)
+* [Start](https://github.com/uoftblueprint/the-period-purse/wiki/Start-API)
+* [Calendar](https://github.com/uoftblueprint/the-period-purse/wiki/Calendar-API)
+* [Info](https://github.com/uoftblueprint/the-period-purse/wiki/Info-API)
+* [Settings](https://github.com/uoftblueprint/the-period-purse/wiki/Settings-API)
 
 Help Pages:
 

@@ -2,7 +2,7 @@ Welcome to the TPP wiki!
 
 Documentation: 
 
-* Model Architecture
+* [Model Architecture](https://github.com/uoftblueprint/the-period-purse/wiki/Model-Architecture)
 
 Help Pages:
 

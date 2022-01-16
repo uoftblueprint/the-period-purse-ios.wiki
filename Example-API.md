@@ -28,7 +28,7 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
 
 ***
 
-# Settings
+# Calendar
 
 ## ```GETPeriodFlowOnChristmas```
 - This will get the user's record flow level on Christmas given the year

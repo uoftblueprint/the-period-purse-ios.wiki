@@ -1,12 +1,41 @@
+Helpful pages: 
+- JS types: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures (JS is not strongly typed but let's be certain of what values are expected and retrieved)
+
+***
+
 BLANK FORMAT BELOW
+
+***
 
 # \<App Page\> 
 
 ## ```API Method Name```
-Add a description about what the method does. What ```AsyncStorage API(s)``` does it call? What does it store? what models does it change? 
+- Add a description about what the method does
+- What ```AsyncStorage API(s)``` does it call? In what order? 
+- What does it store/modify? What ```key``` are you storing the value with in AsyncStorage? 
+- What does it retrieve? What ```key``` are you looking up in AsyncStorage? Is it ok if it's not there? 
+- What does it delete? What ```key``` are you deleting in AsyncStorage?
 
 ### \<Signature\>
 ``` Insert Method Signature in the code quotation marks ```
 
 ### \<Returns\>
-What does it return?  
+- What does it return? In most cases a promise, but if you are retrieving a value, specify the type, or domain of values if applicable  
+
+***
+
+EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'm using as an example)
+
+***
+
+# Settings
+
+## ```GETPeriodFlowOnChristmas```
+- This will get the user's record flow level on Christmas given the year
+- Calls ```AsyncStorage.getItem()``` using the given year as a key 
+
+### \<Signature\>
+``` static GETPeriodFlowOnChristmas(year: number) -> string ```
+
+### \<Returns\>
+- Returns string from values {``` LIGHT, MEDIUM, HEAVY, SPOTTING ```} or NULL 

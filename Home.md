@@ -2,10 +2,9 @@ Welcome to the TPP wiki!
 
 API Documentation: 
 
-* [Start API](https://github.com/uoftblueprint/the-period-purse/wiki/Start-API)
-* [Calendar API](https://github.com/uoftblueprint/the-period-purse/wiki/Calendar-API)
-* [Info API](https://github.com/uoftblueprint/the-period-purse/wiki/Info-API)
-* [Settings API](https://github.com/uoftblueprint/the-period-purse/wiki/Settings-API)
+* [Helen + Annie's API](https://github.com/uoftblueprint/the-period-purse/wiki/Helen-Annie-API)
+* [Emily + Roy's API](https://github.com/uoftblueprint/the-period-purse/wiki/Emily-Roy-API)
+* [Kenneth + Edward API](https://github.com/uoftblueprint/the-period-purse/wiki/Kenneth-Edward-API)
 
 Help Pages:
 

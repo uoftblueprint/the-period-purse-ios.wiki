@@ -4,7 +4,7 @@ API Documentation:
 
 * [Helen + Annie's API](https://github.com/uoftblueprint/the-period-purse/wiki/Helen-Annie-API)
 * [Emily + Roy's API](https://github.com/uoftblueprint/the-period-purse/wiki/Emily-Roy-API)
-* [Kenneth + Edward API](https://github.com/uoftblueprint/the-period-purse/wiki/Kenneth-Edward-API)
+* [Kenneth + Edward's API](https://github.com/uoftblueprint/the-period-purse/wiki/Kenneth-Edward-API)
 
 Help Pages:
 

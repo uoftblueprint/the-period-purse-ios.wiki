@@ -2,7 +2,7 @@ Welcome to the TPP wiki!
 
 API Documentation: 
 
-* [Example API Documentation](https://github.com/uoftblueprint/the-period-purse/wiki/Helen-Annie-API)
+* [Example API Documentation](https://github.com/uoftblueprint/the-period-purse/wiki/Example-API)
 * [Helen + Annie's API](https://github.com/uoftblueprint/the-period-purse/wiki/Helen-Annie-API)
 * [Emily + Roy's API](https://github.com/uoftblueprint/the-period-purse/wiki/Emily-Roy-API)
 * [Kenneth + Edward's API](https://github.com/uoftblueprint/the-period-purse/wiki/Kenneth-Edward-API)

@@ -17,7 +17,7 @@ BLANK FORMAT BELOW
 - What does it delete? What ```key``` are you deleting in AsyncStorage?
 
 ### Signature
-``` Insert Method Signature in the code quotation marks ```
+``` static functionName(x: string, y: boolean): ReturnValue ```
 
 ### Returns
 - What does it return? In most cases a promise, but if you are retrieving a value, specify the type, or domain of values if applicable  
@@ -35,7 +35,7 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
 - Calls ```AsyncStorage.getItem()``` using the given year as a key 
 
 ### Signature
-``` static GETPeriodFlowOnChristmas(year: number) -> string ```
+``` static GETPeriodFlowOnChristmas(year: number): string ```
 
 ### Returns
 - Returns string from values {``` LIGHT, MEDIUM, HEAVY, SPOTTING ```} or NULL 

@@ -9,7 +9,7 @@ BLANK FORMAT BELOW
 
 # \<App Page\> 
 
-## ```API Method Name```
+## ```/<API Method Name/>```
 - Add a description about what the method does
 - What ```AsyncStorage API(s)``` does it call? In what order? 
 - What does it store/modify? What ```key``` are you storing the value with in AsyncStorage? 

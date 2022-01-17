@@ -54,24 +54,31 @@ BLANK FORMAT BELOW
 
 ***
 
-# \<App Page\> 
+# Cycle
 
-## ```/<API Method Name/>```
-- Add a description about what the method does
-- What ```AsyncStorage API(s)``` does it call? In what order? 
-- What does it store/modify? What ```key``` are you storing the value with in AsyncStorage? 
-- What does it retrieve? What ```key``` are you looking up in AsyncStorage? Is it ok if it's not there? 
-- What does it delete? What ```key``` are you deleting in AsyncStorage?
+## GETAveragePeriodLength()
+- This will get the user's average period length 
+- Calls ```AsyncStorage.getItem()``` using "averagePeriodLength" as the key
 
 ### Signature
-``` static functionName(x: string, y: boolean): ReturnValue ```
+``` static GETAveragePeriodLength(): int ```
 
 ### Returns
-- What does it return? In most cases a promise, but if you are retrieving a value, specify the type, or domain of values if applicable  
+- Returns int representing the user's average period length or NULL if no data had been given
+
+## GETAverageCycleLength()
+- This will get the user's average cycle length 
+- Calls ```AsyncStorage.getItem()``` using "averageCycleLength" as the key
+
+### Signature
+``` static GETAverageCycleLength(): int ```
+
+### Returns
+- Returns int representing the user's average cycle length or NULL if no data had been given
 
 ***
 
-# \<App Page\> 
+# Settings
 
 ## ```/<API Method Name/>```
 - Add a description about what the method does

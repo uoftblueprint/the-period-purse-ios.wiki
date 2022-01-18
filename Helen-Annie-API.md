@@ -22,7 +22,7 @@ BLANK FORMAT BELOW
 
 ## POSTInitialPeriodLength
 - This will create the user's initial period length
-- JSONifies periodLength to make it into a string and then calls ```AsyncStorage.setItem()``` using "periodLength" as the key and the periodLength string as the value
+- JSONifies periodLength into a string and then calls ```AsyncStorage.setItem()``` using "periodLength" as the key and the periodLength string as the value
 
 ### Signature
 ``` static POSTInitialPeriodLength(periodLength: int): Promise```
@@ -44,7 +44,7 @@ BLANK FORMAT BELOW
 
 ## POSTSymptomsToTrack
 - This will create the user's initial tracking preferences for what symptoms to track
-- Calls ```AsyncStorage.setItem()``` using a specific symptom (string) as the key and the corresponding boolean as the value
+- Calls ```AsyncStorage.setItem()``` using a specific symptom (string) as the key and the corresponding JSONified boolean as the value
 
 ### Signature
 ``` static POSTSymptomsToTrack(flow: bool, mood: bool, sleep: bool, cramps: bool, exercise: bool): Promise```
@@ -102,7 +102,7 @@ BLANK FORMAT BELOW
 
 ## POSTUpdatePreferences
 - This will update user's tracking preferences 
-- Calls ```AsyncStorage.setItem()``` using the symptom as the key and the corresponding boolean as the value
+- Calls ```AsyncStorage.mergeItem()``` using the symptom as the key and the corresponding JSONified boolean as the value
 
 ### Signature
 ``` static POSTUpdatePreferences(flow: bool, mood: bool, sleep: bool, cramps: bool, exercise: bool): Promise```

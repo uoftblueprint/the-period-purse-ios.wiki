@@ -1,41 +1,49 @@
-Helpful pages: 
-- JS types: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures (JS is not strongly typed but let's be certain of what values are expected and retrieved)
 
-***
+# Year View
 
-BLANK FORMAT BELOW
+*TODO*: Where to mention the structure of the stored year data? Here? It's also relevant for other pages of the wiki, so idk.
 
-***
-
-# \<Year View\> 
-
-## ```/<GETYearData year:int)/>```
-- Makes API request to AsyncStorage to review symptoms for the entire year
-- It calls *getItem*(What ```AsyncStorage API(s)``` does it call? In what order? 
-- What does it store/modify? What ```key``` are you storing the value with in AsyncStorage? 
-- What does it retrieve? What ```key``` are you looking up in AsyncStorage? Is it ok if it's not there? 
-- What does it delete? What ```key``` are you deleting in AsyncStorage?
+## ```GETYearData```
+- Makes API request to AsyncStorage to access symptoms for the entire year
+- It calls ```getItem``` with the year as the key. What ```AsyncStorage API(s)``` does it call? In what order? 
+- It will check the length of the stored array for each month to verify validity of each one. It will do so by verifying that the number of elements (representing days) in each month has a size of 28-31.
 
 ### Signature
-``` static functionName(x: string, y: boolean): ReturnType ```
+``` static GETYearData(year: int): Promise ```
 
 ### Returns
-- What does it return? In most cases a promise, but if you are retrieving a value, specify the type, or domain of values if applicable  
+- Promise resolving when operation finishes. Contains a dict of month objects for the year. If the year is not yet stored, return an empty dict.
 
-***
 
-EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'm using as an example)
 
-***
+# Month View
 
-# Calendar
+## Filtering by Symptoms
 
-## ```GETPeriodFlowOnChristmas```
-- This will get the user's record flow level on Christmas given the year
-- Calls ```AsyncStorage.getItem()``` using the given year as a key 
+*TODO*: Idk if this is the type of thing to include in API? I think it's not so I'm not editing this.
+
+
+Just use GETYearData and store in local variable (Should have info for whole year loaded in local memory, so we don’t need to re-query Async Storage whenever scrolling)
+
+Store lists for each symptom on startup (cache it), and when SelectedView is changed, switch to corresponding list.
+
+## ```POSTMostRecentCalendarState```
+- Saves user's current selected view, selected month, and selected year, to preserve the thing they are looking at. Meant to be used when user exits calendar page in any way.
+- Calls ```setItem``` with key "selectedView", storing ```selectedView```
+- Then, calls ```setItem``` with key "selectedMonth", storing ```selectedMonth```
+- Then, calls ```setItem``` with key "selectedYear", storing ```selectedYear```
+- returns a promise resolving when all ``setItem``` calls are done.
 
 ### Signature
-``` static GETPeriodFlowOnChristmas(year: number): string ```
+``` static POSTMostRecentCalendarState(selectedView: string, selectedMonth: integer, selectedYear: integer): Promise```
 
-### Returns
-- Returns string from values {``` LIGHT, MEDIUM, HEAVY, SPOTTING ```} or NULL 
+## ```GETMostRecentCalendarState```
+- Retrieves user's previous selected view, selected month, and selected year, to preserve the thing they are looking at. Meant to be used when user returns to the calendar page in any way.
+- Calls ```getItem``` with key "selectedView", and stores result in a dictionary under key "selectedView"
+- Then, calls ```getItem``` with key "selectedMonth", and stores result in dictionary under key "selectedMonth"
+- Then, calls ```getItem``` with key "selectedYear", and stores result in dictionary under key "selectedMonth"`
+- returns a promise resolving when all ```getItem``` operations complete. Promise contains a dictionary of ```{"selectedView": selectedView, "selectedMonth": selectedMonth, "selectedYear": selectedYear}```
+
+### Signature
+``` static GETMostRecentCalendarState(): Promise```
+

@@ -36,7 +36,7 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
 - Calls ```getItem(<day: int><month: int><year: int>)``` -> might need to chain together a few getItems in promises
 
 ### Signature
-``` GETsymptomsForDate(pass in <day: int><month: int><year: int>) ```
+``` GETsymptomsForDate(<day: int><month: int><year: int>) ```
 
 ### Returns
 - Returns the object of symptom values for that day ```{flow: "light", mood: "sad", ...}```, or a default version if it didn't exist (or null not sure which to choose yet).

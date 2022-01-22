@@ -31,12 +31,11 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
 # Log Daily Symptoms
 
 ## ```GETsymptomsForDate```
-- Check if the year/month combo exists, if not create that year/month and add this entry into it.
-- When you click onto any date in the month view, we will first check if that date has any prior saved period symptom data from the local storage.
-- Calls ```getItem()``` with the year as the key value.
+- Retrieves the user's symptom data for the given date.
+- Calls ```getItem()``` with the "calendar" as the key value, then navigate to the desired date with the given year, month, and day to get data.
 
 ### Signature
-``` GETsymptomsForDate(<day: int><month: int><year: int>): promise ```
+``` GETsymptomsForDate(<day: int><month: int><year: int>): Promise ```
 
 ### Returns
-- Returns promise resolving when the set operation is completed.
+- Returns promise resolving when the set operation is completed. Promise contains a dictionary of the day's symptoms {"Flow": "light", "Mood": "sad", ...} if it previously existed, otherwise the promise contains a default version of the symptoms.

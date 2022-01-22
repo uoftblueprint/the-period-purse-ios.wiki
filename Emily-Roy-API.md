@@ -33,10 +33,10 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
 ## ```GETsymptomsForDate```
 - Check if the year/month combo exists, if not create that year/month and add this entry into it.
 - When you click onto any date in the month view, we will first check if that date has any prior saved period symptom data from the local storage.
-- Calls ```getItem(<day: int><month: int><year: int>)``` -> might need to chain together a few getItems in promises
+- Calls ```getItem()``` with the year as the key value.
 
 ### Signature
-``` GETsymptomsForDate(<day: int><month: int><year: int>) ```
+``` GETsymptomsForDate(<day: int><month: int><year: int>): promise ```
 
 ### Returns
-- Returns the object of symptom values for that day ```{flow: "light", mood: "sad", ...}```, or a default version if it didn't exist (or null not sure which to choose yet).
+- Returns promise resolving when the set operation is completed.

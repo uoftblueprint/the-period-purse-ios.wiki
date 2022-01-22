@@ -81,7 +81,7 @@ BLANK FORMAT BELOW
 # Settings
 
 ## DELETEAccountData
-- This will removes the whole AsyncStorage data, for all clients, libraries, etc. 
+- This will remove the whole AsyncStorage data, for all clients, libraries, etc. 
 - Calls ```AsyncStorage.clear()```
 
 ### Signature
@@ -129,3 +129,47 @@ BLANK FORMAT BELOW
 
 ### Returns
 - A promise resolving when the set operation is completed. 
+
+### GETIsOnPeriod
+- Checks if the user is currently on their period 
+- Checks to see if the current date has a flow recorded
+
+### Signature
+``` static GETIsOnPeriod(): bool```
+
+### Returns
+- a boolean stating if the user is on their period
+
+### GETMostRecentPeriodStartDate
+- Gets the start date of the most recent period
+
+### Signature
+``` static GETMostRecentPeriodStartDate(): str```
+
+### Returns
+- A string saying when the most recent period started
+
+## GETCycleDonutPercent
+- Produces the progress ring that displays where the user is at in their cycle
+- Returns the percent away they are from their next period 
+- calls on ```GETIsOnPeriod```
+- calls on ```GETAverageCycleLength()```
+- calls on ```GETMostRecentPeriodStartDate()```
+- if the user is currently on their period, return 100.00
+- if the user is not on their period, call ```GETMostRecentPeriodStartDate()```, ```GETAverageCycleLength()```, and the current date to calculate how far they are from their period starting as a percentage
+
+### Signature
+``` GETCycleDonutPercent(): float```
+
+### Returns
+- float denoting how far away they are from their next period by percentage
+
+### POSTCycleDonutPercent
+- Posts how far the user is to their period as a percentage
+- calls setsItem("CycleDonutPercentage", float) 
+
+### Signature
+```POSTCycleDonutPercent(percent: float): Promise```
+
+### Returns
+-  A promise resolving when the set operation is completed. 

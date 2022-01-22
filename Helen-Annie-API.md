@@ -130,7 +130,7 @@ BLANK FORMAT BELOW
 ### Returns
 - A promise resolving when the set operation is completed. 
 
-### GETIsOnPeriod
+## GETIsOnPeriod
 - Checks if the user is currently on their period 
 - Checks to see if the current date has a flow recorded
 
@@ -140,7 +140,7 @@ BLANK FORMAT BELOW
 ### Returns
 - a boolean stating if the user is on their period
 
-### GETMostRecentPeriodStartDate
+## GETMostRecentPeriodStartDate
 - Gets the start date of the most recent period
 
 ### Signature
@@ -164,7 +164,7 @@ BLANK FORMAT BELOW
 ### Returns
 - float denoting how far away they are from their next period by percentage
 
-### POSTCycleDonutPercent
+## POSTCycleDonutPercent
 - Posts how far the user is to their period as a percentage
 - calls setsItem("CycleDonutPercentage", float) 
 

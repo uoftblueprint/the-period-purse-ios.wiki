@@ -32,7 +32,7 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
 
 ## ```GETsymptomsForDate```
 - Retrieves the user's symptom data for the given date.
-- Calls ```getItem()``` with the "calendar" as the key value, then navigate to the desired date with the given year, month, and day to get data.
+- Calls ```getItem()``` with the year as the key value, then navigate to the desired date with the given month, and day to get data.
 
 ### Signature
 ``` GETsymptomsForDate(<day: int><month: int><year: int>): Promise ```

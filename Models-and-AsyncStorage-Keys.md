@@ -1,3 +1,11 @@
+# AsyncStorage Keys
+A list of all keys stored in AsyncStorage that can be retrieved:
+```
+averagePeriodLength: float
+averageCycleLength: float
+
+```
+
 # Models 
 
 ## ```Logging Symptoms```

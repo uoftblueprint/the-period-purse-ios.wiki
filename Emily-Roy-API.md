@@ -59,7 +59,7 @@ If index is empty (no data): add object with flow symptom = “MEDIUM”
 Else (data already there):
 Flip the flow value (no flow -> medium flow, any other flow -> no flow)
 
-- Calls ```mergeItem()``` with the year as the key value, and the JSONified symptom data as the value, {month: [...,{symptoms},...].
+- Calls ```mergeItem()``` with the year as the key value, and the JSONified symptom data as the value, {month: [...,{symptoms},...]. (maybe we can just call POSTsymptomsForDate.)
 
 ### Signature
 ``` LogMultiDayPeriod(array of dates): Promise ```

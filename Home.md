@@ -1,5 +1,8 @@
 Welcome to the TPP wiki!
 
+Model Documentation: 
+* [Models](https://github.com/uoftblueprint/the-period-purse/wiki/models)
+
 API Documentation: 
 
 * [Example API Documentation](https://github.com/uoftblueprint/the-period-purse/wiki/Example-API)

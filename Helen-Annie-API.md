@@ -1,23 +1,3 @@
-BLANK FORMAT BELOW
-***
-
-# \<App Page\> 
-
-## ```/<API Method Name/>```
-- Add a description about what the method does
-- What ```AsyncStorage API(s)``` does it call? In what order? 
-- What does it store/modify? What ```key``` are you storing the value with in AsyncStorage? 
-- What does it retrieve? What ```key``` are you looking up in AsyncStorage? Is it ok if it's not there? 
-- What does it delete? What ```key``` are you deleting in AsyncStorage?
-
-### Signature
-``` static functionName(x: string, y: boolean): ReturnValue ```
-
-### Returns
-- What does it return? In most cases a promise, but if you are retrieving a value, specify the type, or domain of values if applicable  
-
-***
-
 # Onboarding
 
 ## POSTInitialPeriodLength

@@ -1,8 +1,23 @@
 # AsyncStorage Keys
 A list of all keys stored in AsyncStorage that can be retrieved:
 ```
+// Average Period Length of the User, may be NULL
 averagePeriodLength: float
+// Average Period Length of the User, may be NULL
 averageCycleLength: float
+
+// From Onboarding
+initialPeriodStart: Date
+// From Onboarding 
+initialPeriodLength: int
+
+// User's tracking Preferences
+trackFlow: bool 
+trackMood: bool
+trackSleep: bool
+trackCramps: bool
+trackExercise: bool 
+
 
 ```
 

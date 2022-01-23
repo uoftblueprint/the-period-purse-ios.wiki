@@ -53,11 +53,9 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
 
 ## ```LogMultiDayPeriod```
 - Given an array of dates, for each date:
-
-Check if a year/month combo exists, if not create that year/month and add this entry into it.
-If index is empty (no data): add object with flow symptom = “MEDIUM”
-Else (data already there):
-Flip the flow value (no flow -> medium flow, any other flow -> no flow)
+  * Check if a year/month combo exists, if not create that year/month and add this entry into it.
+    * If index is empty (no data): add object with flow symptom = “MEDIUM”
+    * Else (data already there): Flip the flow value (no flow -> medium flow, any other flow -> no flow)
 
 - Calls ```mergeItem()``` with the year as the key value, and the JSONified symptom data as the value, {month: [...,{symptoms},...]. (maybe we can just call POSTsymptomsForDate.)
 

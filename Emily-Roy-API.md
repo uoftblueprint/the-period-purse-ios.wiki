@@ -39,3 +39,14 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
 
 ### Returns
 - Returns promise resolving when the set operation is completed. Promise contains a dictionary of the day's symptoms {"Flow": "light", "Mood": "sad", ...} if it previously existed, otherwise the promise contains a default version of the symptoms.
+
+
+## ```POSTsymptomsForDate```
+- Posts the user's symptom data into the local storage for the given date.
+- Calls ```mergeItem()``` with the year as the key value, and the JSONified symptom data as the value, {month: [...,{symptoms},...].
+
+### Signature
+``` POSTsymptomsForDate(<day: int><month: int><year: int>,Object(flow: str, mood: str, cramps: str, sleep: float, exercise: array of str)): Promise ```
+
+### Returns
+- Returns promise resolving when the set operation is completed.

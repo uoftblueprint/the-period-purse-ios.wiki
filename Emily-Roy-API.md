@@ -30,7 +30,7 @@
     * If index is empty (no data): add object with flow symptom = “MEDIUM”
     * Else (data already there): Flip the flow value (no flow -> medium flow, any other flow -> no flow)
 
-- Call POSTsymptomsForDate on each date in the array, passing in the date and JSONified symptom data as the value, `{month: [...,{symptoms},...]`.
+- Call `POSTsymptomsForDate` on each date in the array, passing in the date and JSONified symptom data as the value, `{month: [...,{symptoms},...]`.
 
 ### Signature
 ``` LogMultiDayPeriod(array of dates): Promise<void> ```

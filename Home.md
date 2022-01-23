@@ -1,7 +1,7 @@
 Welcome to the TPP wiki!
 
 Model Documentation: 
-* [Models](https://github.com/uoftblueprint/the-period-purse/wiki/models)
+* [Models and AsyncStorage Keys](https://github.com/uoftblueprint/the-period-purse/wiki/Models-and-AsyncStorage-Keys)
 
 API Documentation: 
 

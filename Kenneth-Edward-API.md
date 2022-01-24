@@ -5,7 +5,7 @@
 
 ## ```GETYearData```
 - Makes API request to AsyncStorage to access symptoms for the entire year
-- It calls ```getItem``` with the year as the key. What ```AsyncStorage API(s)``` does it call? In what order? 
+- It calls ```getItem``` with the year as the key. 
 - It will check the length of the stored array for each month to verify validity of each one. It will do so by verifying that the number of elements (representing days) in each month has a size of 28-31.
 
 ### Signature

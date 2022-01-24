@@ -42,8 +42,8 @@ Store lists for each symptom on startup (cache it), and when SelectedView is cha
 - Calls ```getItem``` with key "selectedView", and stores result in a dictionary under key "selectedView"
 - Then, calls ```getItem``` with key "selectedMonth", and stores result in dictionary under key "selectedMonth"
 - Then, calls ```getItem``` with key "selectedYear", and stores result in dictionary under key "selectedMonth"`
-- returns a promise resolving when all ```getItem``` operations complete. Promise contains a dictionary of ```{"selectedView": selectedView, "selectedMonth": selectedMonth, "selectedYear": selectedYear}```
+- returns a dictionary of ```{"selectedView": selectedView, "selectedMonth": selectedMonth, "selectedYear": selectedYear}```
 
 ### Signature
-``` static GETMostRecentCalendarState(): Promise```
+``` static GETMostRecentCalendarState(): dict```
 

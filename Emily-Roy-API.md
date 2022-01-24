@@ -14,6 +14,7 @@
 
 ## ```POSTsymptomsForDate```
 - Posts the user's symptom data into the local storage for the given date.
+- Calls ```getItem()``` with the year as the key value. This is to retrieve the month array for the mergerItem call.
 - Calls ```mergeItem()``` with the year as the key value, and the JSONified symptom data as the value, `{month: [...,{symptoms},...]}`. 
     - This means that if the element representing that day is empty, a new symptom object will be recorded. If there already is data there, `POSTsymptomsForDate` will _rewrite over any existing data_ for that date. 
 - async means that we can `await` for this function

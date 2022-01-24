@@ -14,7 +14,7 @@
 - This will create entries for the user's last period given the start date of their last period
 - Calls ```AsyncStorage.setItem()``` using year as the key and a dictionary mapping month to a certain number of day arrays as the value
 - The number of day arrays is determined by whether the user previously entered their usual period length
-- 5 consecutive entries of medium flow would be initialized as default if the user did not provide their usual period length
+- The creation only happens when the user has given inputs for both periodLength and periodStart
 
 ### Signature
 ``` static POSTInitialPeriodStart(periodStart: date): Promise```
@@ -24,6 +24,7 @@
 
 ## POSTSymptomsToTrack
 - This will create the user's initial tracking preferences for what symptoms to track
+- At least one symptom has to be selected
 - Calls ```AsyncStorage.setItem()``` using a specific symptom (string) as the key and the corresponding JSONified boolean as the value
 
 ### Signature
@@ -116,13 +117,13 @@
 
 ## GETTrackingPreferences
 - This will get whether the user wants to track a certain symptom
-- Calls ```AsyncStorage.getItem()``` using the symptom as the key
+- Calls ```AsyncStorage.getItem()``` 
 
 ### Signature
-``` static GETTrackingPreferences(symptom: str): bool```
+``` static GETTrackingPreferences(): bool[]```
 
 ### Returns
-- A boolean representing whether the user wants to track this symptom.
+- An array of 5 booleans representing whether the user wants to track [flow, mood, sleep, cramps, exercise]
 
 ## POSTUpdatePreferences
 - This will update user's tracking preferences 

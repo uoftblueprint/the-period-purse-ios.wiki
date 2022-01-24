@@ -1,7 +1,5 @@
 
-# Year View
-
-*TODO*: Where to mention the structure of the stored year data? Here? It's also relevant for other pages of the wiki, so idk.
+# Month View
 
 ## ```GETYearData```
 - Makes API request to AsyncStorage to access symptoms for the entire year
@@ -16,11 +14,10 @@
 
 
 
-# Month View
+
 
 ## Filtering by Symptoms
 
-*TODO*: Idk if this is the type of thing to include in API? I think it's not so I'm not editing this.
 
 
 Just use GETYearData and store in local variable (Should have info for whole year loaded in local memory, so we don’t need to re-query Async Storage whenever scrolling)
@@ -28,21 +25,17 @@ Just use GETYearData and store in local variable (Should have info for whole yea
 Store lists for each symptom on startup (cache it), and when SelectedView is changed, switch to corresponding list.
 
 ## ```POSTMostRecentCalendarState```
-- Saves user's current selected view, selected month, and selected year, to preserve the thing they are looking at. Meant to be used when user exits calendar page in any way.
-- Calls ```setItem``` with key "selectedView", storing ```selectedView```
-- Then, calls ```setItem``` with key "selectedMonth", storing ```selectedMonth```
-- Then, calls ```setItem``` with key "selectedYear", storing ```selectedYear```
-- returns a promise resolving when all ``setItem``` calls are done.
+- Saves user's current selected filter, selected month, and selected year, to preserve the thing they are looking at. Meant to be used when user exits calendar page in any way.
+- Call ```multiSet``` on keys "selectedFilter", "selectedMonth" and "selectedYear", with values of ```selectedFilter```, ```selectedMonth```, ```selectedYear```.
+- returns a promise resolving when ```multiSet``` is done.
 
 ### Signature
 ``` static POSTMostRecentCalendarState(selectedView: string, selectedMonth: integer, selectedYear: integer): Promise```
 
 ## ```GETMostRecentCalendarState```
-- Retrieves user's previous selected view, selected month, and selected year, to preserve the thing they are looking at. Meant to be used when user returns to the calendar page in any way.
-- Calls ```getItem``` with key "selectedView", and stores result in a dictionary under key "selectedView"
-- Then, calls ```getItem``` with key "selectedMonth", and stores result in dictionary under key "selectedMonth"
-- Then, calls ```getItem``` with key "selectedYear", and stores result in dictionary under key "selectedMonth"`
-- returns a dictionary of ```{"selectedView": selectedView, "selectedMonth": selectedMonth, "selectedYear": selectedYear}```
+- Retrieves user's previous selected filter, selected month, and selected year, to preserve the thing they are looking at. Meant to be used when user returns to the calendar page in any way.
+- Calls ```multiGet(["selectedFilter", "selectedMonth", "selectedYear"])```. 
+- returns dictionary of form ```{"selectedFilter": selectedFilter, "selectedMonth": selectedMonth, "selectedYear": selectedYear}```
 
 ### Signature
 ``` static GETMostRecentCalendarState(): dict```

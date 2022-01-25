@@ -115,12 +115,12 @@
 ### Returns
 - A promise resolving when the set operation is completed. 
 
-## GETTrackingPreferences
+## GETAllTrackingPreferences
 - This will get whether the user wants to track a certain symptom
 - Calls ```AsyncStorage.getItem()``` 
 
 ### Signature
-``` static GETTrackingPreferences(): bool[]```
+``` static GETAllTrackingPreferences(): bool[]```
 
 ### Returns
 - An array of 5 booleans representing whether the user wants to track [flow, mood, sleep, cramps, exercise]

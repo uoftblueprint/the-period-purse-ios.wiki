@@ -8,7 +8,7 @@ Model Documentation:
 
 API Documentation: 
 
-* [Example API Documentation](https://github.com/uoftblueprint/the-period-purse/wiki/Example-API)
+* [API Documentation Template](https://github.com/uoftblueprint/the-period-purse/wiki/API-Documentation-Template)
 * [Onboarding + Cycle + Settings API](https://github.com/uoftblueprint/the-period-purse/wiki/Onboarding,-Cycle,-Settings-API)
 * [Log Daily Symptoms + Log Multiple Symptoms API](https://github.com/uoftblueprint/the-period-purse/wiki/Log-Daily-Symptoms,-Log-Multiple-Symptoms-API)
 * [Calendar API](https://github.com/uoftblueprint/the-period-purse/wiki/Calendar-API)

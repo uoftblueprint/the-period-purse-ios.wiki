@@ -1,4 +1,7 @@
-Welcome to the TPP wiki!
+# Welcome to the TPP wiki!
+
+API Example: 
+* [Example API Service File](https://github.com/uoftblueprint/the-period-purse/wiki/Example-API-Service-File)
 
 Model Documentation: 
 * [Models and AsyncStorage Keys](https://github.com/uoftblueprint/the-period-purse/wiki/Models-and-AsyncStorage-Keys)

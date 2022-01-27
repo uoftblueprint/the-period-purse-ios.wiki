@@ -6,9 +6,9 @@ Model Documentation:
 API Documentation: 
 
 * [Example API Documentation](https://github.com/uoftblueprint/the-period-purse/wiki/Example-API)
-* [Helen + Annie's API](https://github.com/uoftblueprint/the-period-purse/wiki/Helen-Annie-API)
-* [Emily + Roy's API](https://github.com/uoftblueprint/the-period-purse/wiki/Emily-Roy-API)
-* [Kenneth + Edward's API](https://github.com/uoftblueprint/the-period-purse/wiki/Kenneth-Edward-API)
+* [Onboarding + Cycle + Settings API](https://github.com/uoftblueprint/the-period-purse/wiki/Onboarding,-Cycle,-Settings-API)
+* [Log Daily Symptoms + Log Multiple Symptoms API](https://github.com/uoftblueprint/the-period-purse/wiki/Log-Daily-Symptoms,-Log-Multiple-Symptoms-API)
+* [Calendar API](https://github.com/uoftblueprint/the-period-purse/wiki/Calendar-API)
 
 Help Pages:
 

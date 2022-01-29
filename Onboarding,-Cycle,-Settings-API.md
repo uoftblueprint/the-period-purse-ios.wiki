@@ -2,7 +2,7 @@
 
 ## POSTInitialPeriodLength
 - This will create the user's initial period length
-- JSONifies periodLength into a string and then calls ```AsyncStorage.setItem()``` using "periodLength" as the key and the periodLength string as the value
+- JSONifies periodLength into a string and then calls ```AsyncStorage.setItem()``` using "periodLength" as the key and the periodLength string as the value and using "averagePeriodLength" as the key and the periodLength string as the value
 
 ### Signature
 ``` static POSTInitialPeriodLength(periodLength: int): Promise```

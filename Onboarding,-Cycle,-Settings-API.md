@@ -119,6 +119,10 @@
         start: 2022-01-01,
         periodDays: 5
     }, 
+    }
+        start: 2022-01-28,
+        periodDays: 6
+    }, 
     ...
 }
 ```

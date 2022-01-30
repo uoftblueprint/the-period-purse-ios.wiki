@@ -38,7 +38,8 @@
 # Cycle
 
 ## GETAveragePeriodLength
-- This will get the user's average period length 
+- This will get the user's average period length which is stored as a key value pair
+- No calculation necessary, assume there is a key ```averagePeriodLength``` in ```AsyncStorage``` 
 - Calls ```AsyncStorage.getItem()``` using "averagePeriodLength" as the key
 
 ### Signature
@@ -48,7 +49,8 @@
 - An integer representing the user's average period length or NULL if no data had been given.
 
 ## GETAverageCycleLength
-- This will get the user's average cycle length 
+- This will get the user's average cycle length which is stored as a key value pair
+- No calculation necessary, assume there is a key ```averageCycleLength``` in ```AsyncStorage``` 
 - Calls ```AsyncStorage.getItem()``` using "averageCycleLength" as the key
 
 ### Signature
@@ -59,7 +61,7 @@
 
 ## GETIsOnPeriod
 - Checks if the user is currently on their period 
-- Checks to see if the current date has a flow recorded
+- Checks to see if the current date is logged as a period day or non-period day
 
 ### Signature
 ``` static GETIsOnPeriod(): bool```
@@ -68,13 +70,13 @@
 - a boolean stating if the user is on their period
 
 ## GETMostRecentPeriodStartDate
-- Gets the start date of the most recent period
+- Gets the start date of the most recent period by traversing through records until you find the most recent date logged as a period day
 
 ### Signature
-``` static GETMostRecentPeriodStartDate(): str```
+``` static GETMostRecentPeriodStartDate(): Date```
 
 ### Returns
-- A string saying when the most recent period started
+- A Date object [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) saying when the most recent period started
 
 ## GETCycleDonutPercent
 - Produces the progress ring that displays where the user is at in their cycle
@@ -100,6 +102,26 @@
 
 ### Returns
 -  A promise resolving when the set operation is completed. 
+
+## GETCycleHistoryByYear (this replaces year view)
+- Given the year, get the intervals the user had a period in that year
+- This is the new replacement for year view
+
+### Signature 
+```GETCycleHistoryByYear(year: int): Promise```
+
+### Returns 
+- A promise which resolves with an object containing intervals of the users period in that year
+- Example return object: 
+```
+{
+    {
+        start: 2022-01-01,
+        periodDays: 5
+    }, 
+    ...
+}
+```
 
 ***
 

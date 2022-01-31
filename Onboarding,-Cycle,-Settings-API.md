@@ -59,8 +59,9 @@
 ### Returns
 - An integer representing the user's average cycle length or NULL if no data had been given.
 
-## GETIsOnPeriod
+## GETPeriodDay
 - Checks if the user is currently on their period 
+- Return 0 if user is not on period, return positive number of period day otherwise if user is on period (walk backwards to count number of period days)
 - Checks to see if the current date is logged as a period day or non-period day
 
 ### Signature
@@ -71,6 +72,7 @@
 
 ## GETMostRecentPeriodStartDate
 - Gets the start date of the most recent period by traversing through records until you find the most recent date logged as a period day
+- Basically most recent matched pattern of " _ X " where _ is a non period day and X is a period day 
 
 ### Signature
 ``` static GETMostRecentPeriodStartDate(): Date```
@@ -79,12 +81,13 @@
 - A Date object [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) saying when the most recent period started
 
 ## GETCycleDonutPercent
+- EXAMPLE: average cycle length = 30, most recent start date = 2022-01-01, get period day = 0 
 - Produces the progress ring that displays where the user is at in their cycle
 - Returns the percent away they are from their next period 
-- calls on ```GETIsOnPeriod```
+- First check if ```CycleDonutPercentage``` has a value in AsyncStorage for today's date, if yes just use that percentage, if no, do calculation and use ```POSTCycleDonutPercent``` to replace with new date and percentage 
+- calls on ```GETPeriodDay```
 - calls on ```GETAverageCycleLength()```
 - calls on ```GETMostRecentPeriodStartDate()```
-- if the user is currently on their period, return 100.00
 - if the user is not on their period, call ```GETMostRecentPeriodStartDate()```, ```GETAverageCycleLength()```, and the current date to calculate how far they are from their period starting as a percentage
 
 ### Signature
@@ -95,7 +98,8 @@
 
 ## POSTCycleDonutPercent
 - Posts how far the user is to their period as a percentage
-- calls setsItem("CycleDonutPercentage", float) 
+- calls setsItem("CycleDonutPercentage", object)
+- object is in format {'2022-01-01': float}
 
 ### Signature
 ```POSTCycleDonutPercent(percent: float): Promise```

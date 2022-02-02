@@ -65,10 +65,10 @@
 - Checks to see if the current date is logged as a period day or non-period day
 
 ### Signature
-``` static GETIsOnPeriod(): bool```
+``` static GETPeriodDay(): int```
 
 ### Returns
-- a boolean stating if the user is on their period
+- an integer with 0 if user is not on period, and otherwise the number of days the user has been on their period.
 
 ## GETMostRecentPeriodStartDate
 - Gets the start date of the most recent period by traversing through records until you find the most recent date logged as a period day

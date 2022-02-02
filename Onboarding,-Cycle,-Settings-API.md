@@ -43,10 +43,10 @@
 - Calls ```AsyncStorage.getItem()``` using "averagePeriodLength" as the key
 
 ### Signature
-``` static GETAveragePeriodLength(): int ```
+``` static GETAveragePeriodLength(): Promise ```
 
 ### Returns
-- An integer representing the user's average period length or NULL if no data had been given.
+- A Promise that resolves into either an integer representing the user's average period length or NULL if no data had been given.
 
 ## GETAverageCycleLength
 - This will get the user's average cycle length which is stored as a key value pair
@@ -54,31 +54,31 @@
 - Calls ```AsyncStorage.getItem()``` using "averageCycleLength" as the key
 
 ### Signature
-``` static GETAverageCycleLength(): int ```
+``` static GETAverageCycleLength(): Promise ```
 
 ### Returns
-- An integer representing the user's average cycle length or NULL if no data had been given.
+- A Promise that resolves into either an integer representing the user's average cycle length or NULL if no data had been given.
 
 ## GETPeriodDay
 - Checks if the user is currently on their period 
-- Return 0 if user is not on period, return positive number of period day otherwise if user is on period (walk backwards to count number of period days)
+- Return a Promise that resolves into 0 if user is not on period, and a positive number of period day otherwise if user is on period (walk backwards to count number of period days)
 - Checks to see if the current date is logged as a period day or non-period day
 
 ### Signature
-``` static GETPeriodDay(): int```
+``` static GETPeriodDay(): Promise```
 
 ### Returns
-- an integer with 0 if user is not on period, and otherwise the number of days the user has been on their period.
+- a promise that contains an integer with 0 if user is not on period, and otherwise the number of days the user has been on their period.
 
 ## GETMostRecentPeriodStartDate
 - Gets the start date of the most recent period by traversing through records until you find the most recent date logged as a period day
 - Basically most recent matched pattern of " _ X " where _ is a non period day and X is a period day 
 
 ### Signature
-``` static GETMostRecentPeriodStartDate(): Date```
+``` static GETMostRecentPeriodStartDate(): Promise```
 
 ### Returns
-- A Date object [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) saying when the most recent period started
+- A Promise that resolves into a Date object [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) saying when the most recent period started
 
 ## GETCycleDonutPercent
 - EXAMPLE: average cycle length = 30, most recent start date = 2022-01-01, get period day = 0 

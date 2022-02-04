@@ -6,7 +6,7 @@ The purpose of this is so AsyncStorage API calls and parameter/return value vali
 
 ### ```OnboardingService.js```
 ```
-import { AsyncStorage } from 'react-native';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const OnboardingService = {
     // All APIs for Onboarding should be here

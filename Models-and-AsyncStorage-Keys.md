@@ -51,7 +51,7 @@ Year: {
 ```
 
 ### Calendar Example
-The (index + 1) of the refers to the Month or Day of the month. For example, January 1st 2022 is the 0th index of the 0th index in key "2022" in AsyncStorage
+The (index + 1) of the array refers to the Month or Day of the month. For example, January 1st 2022 is the 0th index of the 0th index in key "2022" in AsyncStorage
 ```
 “2022”: [
     // 0th index of the 2022 array is 1st month i.e. January has size 31

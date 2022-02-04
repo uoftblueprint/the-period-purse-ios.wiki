@@ -51,31 +51,33 @@ Year: {
 ```
 
 ### Calendar Example
-
+The (index + 1) of the refers to the Month or Day of the month. For example, January 1st 2022 is the 0th index of the 0th index in key "2022" in AsyncStorage
 ```
-“2022”: {
-    // Array size 31
-    “January”: [{
-                   “Flow”:  “LIGHT”,
-                   “Mood”: “HAPPY”,
-                   "Sleep": "7.5", 
-                   "Cramps": "MEDIUM", 
-                   "Exercise: {"BIKING": "0.5", "RUNNING": "1" },
-                   "Notes": "Happy new year! My resolution is to log symptoms every day."
-                }, 
-                {
-                    “Flow”:  "NONE",
-                    “Mood”: “SAD”,
-                }, 
-                null, 
-                ..., 
-               ], 
-    // Array size 28 or 29 if leap year
-    “February”: [...], 
-    // Array size 31
-    “March”: [...], 
+“2022”: [
+    // 0th index of the 2022 array is 1st month i.e. January has size 31
+    [
+         { // 0th index of the January array is the 1st day i.e. Jan 1st 
+             “Flow”:  “LIGHT”,
+             “Mood”: “HAPPY”,
+             "Sleep": "7.5", 
+             "Cramps": "MEDIUM", 
+             "Exercise: {"BIKING": "0.5", "RUNNING": "1" },
+             "Notes": "Happy new year! My resolution is to log symptoms every day."
+         }, 
+         {
+             “Flow”:  "NONE",
+             “Mood”: “SAD”,
+         }, 
+         null, 
+         ..., 
+    ], 
+
+    // 1st index of the 2022 array is 2nd month i.e. February has size 28 or 29
+    [...], 
+    // 2nd index of the 2022 array is 3rd month i.e. March has size 31 
+    [...], 
     ...
-}
+]
 ```
 
 ##  ```Enums ```

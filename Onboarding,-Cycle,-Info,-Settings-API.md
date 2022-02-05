@@ -157,7 +157,7 @@
 - Calls on ```GETFactCycle()```
 
 ### Signature
-``` static POSTFactCycle(): promise```
+``` static POSTFactCycle(): Promise```
 ### Returns
 -  A promise resolving when the set operation is completed. 
 

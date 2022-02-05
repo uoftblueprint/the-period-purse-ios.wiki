@@ -155,6 +155,7 @@
 - Calls ```AsyncStorage.mergeItem()``` 
 - ```"factCycle": ['2022-01-01', '1']```
 - Calls on ```GETFactCycle()```
+- If ```GETFactCycle()``` returns a null, calls ```AsyncStorage.setItem("factCycle", [currentDate, "1"])```
 
 ### Signature
 ``` static POSTFactCycle(): Promise```

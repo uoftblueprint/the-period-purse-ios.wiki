@@ -153,7 +153,7 @@
 ## POSTFactCycle
 - This will update the date when the user accessed the Info page and updates the fact number they saw
 - Calls ```AsyncStorage.mergeItem()``` 
-- "factCycle": ['2022-01-01', '1']
+- ```"factCycle": ['2022-01-01', '1']```
 - Calls on ```GETFactCycle()```
 
 ### Signature

@@ -133,6 +133,24 @@
 
 ***
 
+# Info
+
+## GETFactCycle
+- This will get the last date when the user accessed the Info page and the fact number they last saw
+- Calls ```AsyncStorage.getItem()``` 
+
+### Signature
+``` static GETFactCycle(): promise```
+
+## POSTFactCycle
+- This will update the date when the user accessed the Info page and updates the fact number they saw
+- Calls ```AsyncStorage.mergeItem()``` 
+- "factCycle": ['2022-01-01', '1']
+- Calls on ```GETFactCycle()```
+
+### Signature
+``` static POSTFactCycle(): promise```
+
 # Settings
 
 ## DELETEAccountData
@@ -156,11 +174,11 @@
 - An array of 5 booleans representing whether the user wants to track [flow, mood, sleep, cramps, exercise]
 
 ## POSTUpdatePreferences
-- This will update user's tracking preferences 
+- This will update the user's tracking preferences 
 - Calls ```AsyncStorage.mergeItem()``` using the symptom as the key and the corresponding JSONified boolean as the value
 
 ### Signature
-``` static POSTUpdatePreferences(flow: bool, mood: bool, sleep: bool, cramps: bool, exercise: bool): Promise```
+``` static POSTUpdatePreferences([flow: bool, mood: bool, sleep: bool, cramps: bool, exercise: bool]): Promise```
 
 ### Returns
 - A promise resolving when the set operation is completed. 

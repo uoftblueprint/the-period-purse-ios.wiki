@@ -138,9 +138,17 @@
 ## GETFactCycle
 - This will get the last date when the user accessed the Info page and the fact number they last saw
 - Calls ```AsyncStorage.getItem()``` 
+- Uses the key "factCycle"
 
 ### Signature
 ``` static GETFactCycle(): promise```
+
+### Returns
+- A promise resolving with an array where the first index is the date in string form and the second index is the fact number 
+- Example return object:
+```
+['2022-01-01', '1']
+```
 
 ## POSTFactCycle
 - This will update the date when the user accessed the Info page and updates the fact number they saw
@@ -150,6 +158,8 @@
 
 ### Signature
 ``` static POSTFactCycle(): promise```
+### Returns
+-  A promise resolving when the set operation is completed. 
 
 # Settings
 

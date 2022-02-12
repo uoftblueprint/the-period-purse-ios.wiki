@@ -26,7 +26,7 @@ trackExercise: bool
 ## ```Logging Symptoms```
 The symptoms of each day are stored in the following JSON format: 
 ```
-class DayInfo: 
+class Symptoms: 
 {
     "Flow”:  FLOW_LEVEL,
     “Mood”: MOOD_LEVEL,

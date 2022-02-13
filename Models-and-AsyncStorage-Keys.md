@@ -42,7 +42,7 @@ class Symptoms:
 Calendar related values can be retrieved using the year and month. For a specific day of a year, retrieve the indexed value in the array for info from that day.  
 
 ```
-class CalendarInfo: 
+class CalendarData: 
 Year: {
     Month: [
         DayInfo

@@ -62,6 +62,7 @@
 ## GETPeriodDay
 - Checks if the user is currently on their period 
 - Return a Promise that resolves into 0 if user is not on period, and a positive number of period day otherwise if user is on period (walk backwards to count number of period days)
+
 - Checks to see if the current date is logged as a period day or non-period day
 
 ### Signature
@@ -72,7 +73,7 @@
 
 ## GETMostRecentPeriodStartDate
 - Gets the start date of the most recent period by traversing through records until you find the most recent date logged as a period day
-- Basically most recent matched pattern of " _ X " where _ is a non period day and X is a period day 
+- Basically most recent matched pattern of " _ _ X "(2 non-period then period) where _ is a non period day and X is a period day 
 
 ### Signature
 ``` static GETMostRecentPeriodStartDate(): Promise```
@@ -110,6 +111,9 @@
 ## GETCycleHistoryByYear (this replaces year view)
 - Given the year, get the intervals the user had a period in that year
 - This is the new replacement for year view
+- NOTE: X _ _ where X is period day, _ is non-period day means the period is ended.
+- NOTE: _ _ X where X is period day, _ is non-period day means the period has started.
+- just find start, iterate up till end, track length
 
 ### Signature 
 ```GETCycleHistoryByYear(year: int): Promise```

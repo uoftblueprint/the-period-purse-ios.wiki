@@ -94,11 +94,14 @@ enum FLOW_LEVEL {
 ```
 enum MOOD_LEVEL {
     HAPPY, 
-    SAD, 
     NEUTRAL, 
+    SAD, 
+    LOL, 
+    IDK, 
+    GREAT, 
     SICK, 
-    ANGRY
-    CUSTOM
+    ANGRY, 
+    LOVED 
 }
 ```
 
@@ -116,9 +119,12 @@ enum CRAMP_LEVEL {
 enum EXERCISE_TYPE {
     CARDIO, 
     YOGA, 
-    STRENGTH,
-    TEAM, 
-    MARTIAL ARTS,
-    CUSTOM
+    STRENGTH, 
+    BALL_SPORT, 
+    MARTIAL_ARTS, 
+    WATER_SPORT, 
+    CYCLE_SPORT, 
+    RACKET_SPORT, 
+    WINTER_SPORT 
 }
 ```

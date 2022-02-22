@@ -104,6 +104,7 @@ enum MOOD_LEVEL {
     LOVED 
 }
 ```
+![image](https://user-images.githubusercontent.com/35851484/155055388-d236dc8f-eaa1-4693-a6d4-1652d123b7bf.png)
 
 ```
 enum CRAMP_LEVEL {
@@ -128,3 +129,4 @@ enum EXERCISE_TYPE {
     WINTER_SPORT 
 }
 ```
+<img width="359" alt="Screen Shot 2022-02-21 at 10 01 58 PM" src="https://user-images.githubusercontent.com/35851484/155055304-0f68dfdc-3bc4-49f7-bf5f-f9828f9399e6.png">

@@ -110,10 +110,11 @@
 
 ## GETCycleHistoryByYear (this replaces year view)
 - Given the year, get the intervals the user had a period in that year
+- Note that if an interval spans the boundary between years (Say a period from Dec 30, 2021 to Jan 4th 2022), it is included in the returned item from both the call for `GETCycleHistoryByYear(2021)` and `GETCycleHistoryByYear(2022)`.
 - This is the new replacement for year view
 - NOTE: X _ _ where X is period day, _ is non-period day means the period is ended.
 - NOTE: _ _ X where X is period day, _ is non-period day means the period has started.
-- just find start, iterate up till end, track length
+
 
 ### Signature 
 ```GETCycleHistoryByYear(year: int): Promise```

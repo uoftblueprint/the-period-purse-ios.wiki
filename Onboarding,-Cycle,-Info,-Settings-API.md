@@ -61,12 +61,13 @@
 
 ## GETPeriodDay
 - Checks if the user is currently on their period 
+- Takes optional argument `calendar` for an object containing symptoms data to query symptoms for dates from. If not provided, it is created. 
 - Return a Promise that resolves into 0 if user is not on period, and a positive number of period day otherwise if user is on period (walk backwards to count number of period days)
 
 - Checks to see if the current date is logged as a period day or non-period day
 
 ### Signature
-``` static GETPeriodDay(): Promise```
+``` static GETPeriodDay(calendar = null): Promise```
 
 ### Returns
 - a promise that contains an integer with 0 if user is not on period, and otherwise the number of days the user has been on their period.
@@ -74,9 +75,10 @@
 ## GETMostRecentPeriodStartDate
 - Gets the start date of the most recent period by traversing through records until you find the most recent date logged as a period day
 - Basically most recent matched pattern of " _ _ X "(2 non-period then period) where _ is a non period day and X is a period day 
+- Takes optional argument `calendar` for an object containing symptoms data to query symptoms for dates from. If not provided, it is created.
 
 ### Signature
-``` static GETMostRecentPeriodStartDate(): Promise```
+``` static GETMostRecentPeriodStartDate(calendar = null): Promise```
 
 ### Returns
 - A Promise that resolves into a Date object [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) saying when the most recent period started
@@ -87,12 +89,13 @@
 - Returns the percent away they are from their next period 
 - First check if ```CycleDonutPercentage``` has a value in AsyncStorage for today's date, if yes just use that percentage, if no, do calculation and use ```POSTCycleDonutPercent``` to replace with new date and percentage 
 - calls on ```GETPeriodDay```
-- calls on ```GETAverageCycleLength()```
-- calls on ```GETMostRecentPeriodStartDate()```
+- calls on ```GETAverageCycleLength```
+- calls on ```GETMostRecentPeriodStartDate```
 - if the user is not on their period, call ```GETMostRecentPeriodStartDate()```, ```GETAverageCycleLength()```, and the current date to calculate how far they are from their period starting as a percentage
+- Takes optional argument `calendar` for an object containing symptoms data to query symptoms for dates from. If not provided, it is created.
 
 ### Signature
-``` GETCycleDonutPercent(): float```
+``` GETCycleDonutPercent(calendar = null): float```
 
 ### Returns
 - float denoting how far away they are from their next period by percentage
@@ -108,7 +111,7 @@
 ### Returns
 -  A promise resolving when the set operation is completed. 
 
-## GETCycleHistoryByYear (this replaces year view)
+## GETCycleHistoryByYear
 - Given the year, get the intervals the user had a period in that year
 - Note that if an interval spans the boundary between years (Say a period from Dec 30, 2021 to Jan 4th 2022), it is included in the returned item from both the call for `GETCycleHistoryByYear(2021)` and `GETCycleHistoryByYear(2022)`.
 - This is the new replacement for year view

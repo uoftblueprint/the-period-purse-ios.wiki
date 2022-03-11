@@ -1,5 +1,7 @@
 # Welcome to the TPP wiki!
 
+Sentry Link: https://github.com/uoftblueprint/the-period-purse/wiki/Sentry
+
 API Example: 
 * [Example API Service File](https://github.com/uoftblueprint/the-period-purse/wiki/Example-API-Service-File)
 

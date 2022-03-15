@@ -221,3 +221,19 @@
 
 ### Returns
 - A promise resolving when the set operation is completed. 
+
+## POSTRemindLogPeriodAdvanceDays
+
+## GETRemindLogPeriodAdvanceDays
+
+## POSTRemindLogPeriodTIme
+
+## GETRemindLogPeriodTime
+
+## POSTRemindLogSymptomsFreq
+
+## GETRemindLogSymptomsFreq
+
+## POSTRemindLogSymptomsTime
+
+## GETRemindLogSymptomsTime

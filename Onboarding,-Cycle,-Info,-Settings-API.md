@@ -11,13 +11,13 @@
 - A promise resolving when the set operation is completed. 
 
 ## POSTInitialPeriodStart
-- This will create entries for the user's last period given the start date of their last period
+- This will create entries for the user's last period given the start date and end date of their last period
 - Calls ```AsyncStorage.setItem()``` using year as the key and a dictionary mapping month to a certain number of day arrays as the value
-- The number of day arrays is determined by whether the user previously entered their usual period length
-- The creation only happens when the user has given inputs for both periodLength and periodStart
+- The number of day arrays is determined by how many days there are between the entered start date and end date
+- The creation only happens when the user has given inputs for both start date and end date 
 
 ### Signature
-``` static POSTInitialPeriodStart(periodStart: date): Promise```
+``` static POSTInitialPeriodStart(periodStart: date, periodEnd: date): Promise```
 
 ### Returns
 - A promise resolving when the set operation is completed. 

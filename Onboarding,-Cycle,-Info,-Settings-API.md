@@ -139,6 +139,14 @@
 }
 ```
 
+## GETDaysSinceLastPeriodEnd
+- This will get the days since the last period ended
+
+### Signature
+``` GETDaysSinceLastPeriodEnd(): promise```
+### Return
+- A Promise that resolves into 0 if the user is on their period, and an integer of the days they have been on their period otherwise. If a last period is not found, 0 is returned.
+
 ***
 
 # Info

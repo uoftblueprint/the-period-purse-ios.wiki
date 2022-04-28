@@ -15,6 +15,9 @@ API Documentation:
 * [Log Daily Symptoms + Log Multiple Symptoms API](https://github.com/uoftblueprint/the-period-purse/wiki/Log-Daily-Symptoms,-Log-Multiple-Symptoms-API)
 * [Calendar API](https://github.com/uoftblueprint/the-period-purse/wiki/Calendar-API)
 
+Misc. Documentation: 
+* [SVG Color Change](https://github.com/uoftblueprint/the-period-purse/wiki/SVG-Color-Change)
+
 Help Pages:
 
 * [How to create a Pull Request (PR)](https://github.com/uoftblueprint/the-period-purse/wiki/How-to-create-a-Pull-Request-(PR))

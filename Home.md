@@ -17,6 +17,8 @@ API Documentation:
 
 Misc. Documentation: 
 * [SVG Color Change](https://github.com/uoftblueprint/the-period-purse/wiki/SVG-Color-Change)
+* [Installing Debugger](https://github.com/uoftblueprint/the-period-purse/wiki/Installing-Debugger)
+* [Common Setup Errors](https://github.com/uoftblueprint/the-period-purse/wiki/Common-Setup-Errors)
 
 Help Pages:
 

@@ -33,7 +33,7 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
 ## ```GETLessonPlanSize```
 - This will get the lesson plan size in bytes
 - Generate filepath using `name`
-- Calls ```RNFS.stat(<filepath>)``` which returns Promise<StatResult>
+- Calls ```RNFS.stat(<filepath>)``` which returns Promise\<StatResult\>
     - Then return `statResult.size` or 0 if file doesn't exist
 
 ### Signature

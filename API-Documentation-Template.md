@@ -12,6 +12,7 @@ BLANK FORMAT BELOW
 ## ```/<API Method Name/>```
 - Add a description about what the method does
 - What ```react-native-fs (RNFS) API(s)``` and/or ```Google Drive API(s)``` does it call? In what order? 
+- Are there iOS or Android-only RNFS APIs you might need to be calling here?
 - What does it store/modify? What file stucture are you storing the value with in RNFS? 
 - What does it retrieve? What file are you looking up in RNFS? Is it ok if it's not there? 
 - What does it delete? What file are you deleting in RNFS?
@@ -24,7 +25,7 @@ BLANK FORMAT BELOW
 
 ***
 
-EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'm using as an example)
+EXAMPLE BELOW (This is not a method we need on the app, it's just a random one I'm using as an example)
 
 ***
 

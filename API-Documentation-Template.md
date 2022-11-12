@@ -37,7 +37,7 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
     - Then return `statResult.size` or 0 if file doesn't exist
 
 ### Signature
-``` static GETPeriodFlowOnChristmas(name: str): int```
+``` static GETLessonPlanSize(name: str): int```
 
 ### Returns
 - Returns int (0 if file doesn't exist)

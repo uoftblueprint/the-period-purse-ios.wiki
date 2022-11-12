@@ -28,7 +28,7 @@ EXAMPLE BELOW (This is not a method we need on the app it's just a random one I'
 
 ***
 
-# Calendar
+# LessonPlan
 
 ## ```GETLessonPlanSize```
 - This will get the lesson plan size in bytes
